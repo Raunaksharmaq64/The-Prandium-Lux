@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Prandium Lux | Luxury Dining & Event Venue</title>
+
+    <meta name="description"
+        content="The Prandium Lux - A premium dining and celebration venue in Bhopal. Experience luxury fine dining, pool deck events, and unforgettable weddings.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Preloader (Optional cinematic feel) -->
+    <div class="preloader" id="preloader">
+        <h2 class="preloader-text">The Prandium Lux</h2>
+        <div class="preloader-line"></div>
+    </div>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917898870090" target="_blank" class="floating-wa" id="floating-wa" title="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="wa-tooltip">Chat with us!</span>
+    </a>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">The Prandium Lux</span>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#about" class="hover-link">About</a>
+                <a href="#services" class="hover-link">Services</a>
+                <a href="#events" class="hover-link">Events</a>
+                <a href="#gallery" class="hover-link">Gallery</a>
+                <a href="#testimonials" class="hover-link">Reviews</a>
+            </div>
+            <a href="#contact" class="btn btn-outline nav-btn">Reserve Now</a>
+            <div class="menu-toggle" id="menu-toggle">
+                <div class="hamburger"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 1. Hero Section -->
+    <header class="hero" id="home">
+        <!-- Background Slideshow -->
+        <div class="hero-slideshow" id="hero-slideshow">
+            <div class="slide active" style="background-image: url('img 6.jpg');"></div>
+            <div class="slide" style="background-image: url('hotel img.jpg');"></div>
+            <div class="slide" style="background-image: url('luxury_pool_deck.png');"></div>
+            <div class="slide" style="background-image: url('event img.jpg');"></div>
+            <div class="slide" style="background-image: url('img 5.jpg');"></div>
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <p class="subtitle gsap-hero-reveal">Welcome to</p>
+            <h1 class="title gsap-hero-reveal">The Prandium Lux</h1>
+            <p class="tagline gsap-hero-reveal">Luxury Dining & Celebration Destination in Bhopal</p>
+            <div class="hero-buttons gsap-hero-reveal">
+                <a href="#contact" class="btn btn-primary btn-glow">Book Event</a>
+                <a href="#services" class="btn btn-outline">Discover More</a>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll Down</p>
+        </div>
+    </header>
+
+    <!-- 2. About Section -->
+    <section class="about section-padding" id="about">
+        <div class="container about-grid">
+            <div class="about-text gsap-fade-up">
+                <p class="section-subtitle">Our Story</p>
+                <h2 class="section-title text-left">Discover Elegance <br>& True Luxury</h2>
+                <div class="title-separator text-left"></div>
+                <p class="lead-text"><strong>The Prandium Lux</strong> is a premium dining and celebration venue located
+                    on Raisen Road in Bhopal.</p>
+                <p>Known for its elegant ambience, pool deck experience, and delicious multi-cuisine food, the venue is
+                    a perfect destination for weddings, birthdays, private parties, and memorable gatherings.</p>
+                <p>Guests enjoy a luxurious environment, warm hospitality, and exceptional culinary experiences.
+                    Discover the true meaning of celebration and taste uniquely curated menus crafted by our expert
+                    chefs.</p>
+
+                <div class="about-stats mt-30">
+                    <div class="stat-item">
+                        <h3 class="stat-number">5★</h3>
+                        <p>Luxury Ambience</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3 class="stat-number">10+</h3>
+                        <p>Event Types</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image-wrapper">
+                <div class="img-box img-box-1" data-speed="0.8">
+                    <img src="luxury_pool_deck.png" alt="Event Setup" loading="lazy">
+                </div>
+                <div class="img-box img-box-2" data-speed="1.2">
+                    <img src="hotel img.jpg" alt="Luxury Interior" loading="lazy">
+                </div>
+                <!-- Decorative element -->
+                <div class="experience-badge">
+                    <span class="years">Premium</span>
+                    <span class="text">Hospitality & Dining</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Services Section -->
+    <section class="services section-padding" id="services">
+        <div class="container">
+            <div class="section-header gsap-fade-up">
+                <p class="section-subtitle">What We Offer</p>
+                <h2 class="section-title">Exceptional Services</h2>
+                <div class="title-separator-center"></div>
+                <p>Experience unmatched luxury and exceptional hospitality tailored for your special moments.</p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Service Cards -->
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Fine Dining</h3>
+                    <p>A multi-cuisine fine dining restaurant offering a taste of excellence in a luxurious setting with
+                        highly skilled chefs.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-swimming-pool"></i></div>
+                    <h3>Pool Deck Dining</h3>
+                    <p>A serene open-air pool deck dining experience for a magical evening under the stars, perfect for
+                        romantic dinners.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-rings-wedding"></i></div>
+                    <h3>Weddings</h3>
+                    <p>Grand and memorable wedding celebrations tailored to perfection for your special day with
+                        complete decor setup.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-birthday-cake"></i></div>
+                    <h3>Birthday Parties</h3>
+                    <p>Vibrant venues and stunning decor for unforgettable birthday celebrations for all age groups.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-glass-cheers"></i></div>
+                    <h3>Private Gatherings</h3>
+                    <p>Exclusive space for private parties and intimate moments with loved ones in a highly personalized
+                        setup.</p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-building"></i></div>
+                    <h3>Corporate Events</h3>
+                    <p>Professional setup for corporate meetings, conferences, product launches, and formal gatherings.
+                    </p>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="service-card gsap-stagger-card">
+                    <div class="service-icon"><i class="fas fa-bed"></i></div>
+                    <h3>Luxury Rooms</h3>
+                    <p>Premium stay rooms designed for ultimate comfort and relaxation before or after your grand event.
+                    </p>
+                    <div class="card-glow"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax Divider / Features -->
+    <section class="features-divider parallax-bg" style="background-image: url('marriage decoration img/img 8.jpg');">
+        <div class="overlay-dark"></div>
+        <div class="container position-relative">
+            <div class="features-grid">
+                <div class="feature-item gsap-fade-up">
+                    <div class="icon-wrapper"><i class="fas fa-crown"></i></div>
+                    <h4>Luxury Ambience</h4>
+                </div>
+                <div class="feature-item gsap-fade-up" style="transition-delay: 0.1s">
+                    <div class="icon-wrapper"><i class="fas fa-hamburger"></i></div>
+                    <h4>Multi-Cuisine</h4>
+                </div>
+                <div class="feature-item gsap-fade-up" style="transition-delay: 0.2s">
+                    <div class="icon-wrapper"><i class="fas fa-concierge-bell"></i></div>
+                    <h4>Professional Staff</h4>
+                </div>
+                <div class="feature-item gsap-fade-up" style="transition-delay: 0.3s">
+                    <div class="icon-wrapper"><i class="fas fa-map-marked-alt"></i></div>
+                    <h4>Spacious Venue</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Events Section -->
+    <section class="events section-padding" id="events">
+        <div class="container">
+            <div class="section-header gsap-fade-up">
+                <p class="section-subtitle">Memories</p>
+                <h2 class="section-title">Events Showcase</h2>
+                <div class="title-separator-center"></div>
+                <p>Moments of joy, beautifully captured at our venue.</p>
+            </div>
+
+            <div class="events-grid">
+                <!-- Group of events with cinematic hover -->
+                <a href="marriage decoration img/img 7.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="Wedding Setup">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 7.jpg" alt="Wedding Setup" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Wedding Setup</h4>
+                            <p>Elegant decoration</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="marriage decoration img/img 15.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="Poolside Celebrations">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 15.jpg" alt="Poolside Celebration" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Poolside Events</h4>
+                            <p>Serene open-air</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="marriage decoration img/img 16.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="DJ Nights">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 16.jpg" alt="DJ Night" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>DJ Nights</h4>
+                            <p>Vibrant dancing</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="marriage decoration img/img 17.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="Birthday Parties">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 17.jpg" alt="Birthday Decor" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Birthday Parties</h4>
+                            <p>Joyful setups</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="marriage decoration img/img 18.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="Night Ambience">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 18.jpg" alt="Night Ambience" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Night Ambience</h4>
+                            <p>Magical lighting</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="marriage decoration img/img 20.jpg" class="event-item glightbox" data-gallery="events-gallery"
+                    data-title="Family Gatherings">
+                    <div class="event-img-box">
+                        <img src="marriage decoration img/img 20.jpg" alt="Family Gathering" loading="lazy">
+                        <div class="event-overlay">
+                            <i class="fas fa-search-plus"></i>
+                            <h4>Family Gatherings</h4>
+                            <p>Intimate space</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Gallery Section with Filter -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header gsap-fade-up">
+                <p class="section-subtitle">Visuals</p>
+                <h2 class="section-title">Our Gallery</h2>
+                <div class="title-separator-center"></div>
+                <p>Explore the luxurious corners of The Prandium Lux.</p>
+            </div>
+
+            <div class="gallery-filters gsap-fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="food">Gourmet Food</button>
+                <button class="filter-btn" data-filter="interior">Luxury Interior</button>
+                <button class="filter-btn" data-filter="events">Event Decor</button>
+            </div>
+
+            <div class="gallery-grid" id="masonry-gallery">
+                <!-- Food -->
+                <a href="food img/img 2.jpg" class="gallery-item food glightbox" data-title="Gourmet Dish">
+                    <img src="food img/img 2.jpg" alt="Delicious Food" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="food img/img 3.jpg" class="gallery-item food glightbox" data-title="Culinary Art">
+                    <img src="food img/img 3.jpg" alt="Culinary Art" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="food img/img 4.jpg" class="gallery-item food glightbox" data-title="Fine Dining">
+                    <img src="food img/img 4.jpg" alt="Fine Dining Food" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+
+                <!-- Rooms/Interior -->
+                <a href="beds img/img 10.jpg" class="gallery-item interior glightbox" data-title="Luxury Room">
+                    <img src="beds img/img 10.jpg" alt="Luxury Room" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="beds img/img 11.jpg" class="gallery-item interior glightbox" data-title="Premium Stay">
+                    <img src="beds img/img 11.jpg" alt="Premium Stay" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="beds img/img 12.jpg" class="gallery-item interior glightbox" data-title="Hotel Interior">
+                    <img src="beds img/img 12.jpg" alt="Hotel Interior" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="img 6.jpg" class="gallery-item interior glightbox" data-title="Ambience">
+                    <img src="img 6.jpg" alt="Ambience" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+
+                <!-- Events/Decor -->
+                <a href="marriage decoration img/img 8.jpg" class="gallery-item events glightbox"
+                    data-title="Event Setup">
+                    <img src="marriage decoration img/img 8.jpg" alt="Event Setup" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+                <a href="marriage decoration img/img 19.jpg" class="gallery-item events glightbox"
+                    data-title="Marriage Decoration">
+                    <img src="marriage decoration img/img 19.jpg" alt="Marriage Decoration" loading="lazy">
+                    <div class="gallery-hover"><i class="fas fa-plus"></i></div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cinematic Video/Slideshow Reel -->
+    <section class="cinematic-reel">
+        <div class="reel-container">
+            <div class="reel-content">
+                <h3 class="reel-title">Experience The Magic</h3>
+                <p>A place where every moment feels like a cinematic masterpiece.</p>
+                <a href="#contact" class="btn btn-primary mt-20">Plan Your Visit</a>
+            </div>
+            <!-- Auto-playing CSS slideshow to simulate a video reel -->
+            <div class="reel-slideshow" id="reelSlideshow">
+                <div class="reel-slide active" style="background-image: url('img 6.jpg');"></div>
+                <div class="reel-slide" style="background-image: url('luxury_pool_deck.png');"></div>
+                <div class="reel-slide" style="background-image: url('food img/img 21.jpg');"></div>
+                <div class="reel-slide" style="background-image: url('marriage decoration img/img 15.jpg');"></div>
+                <div class="reel-slide" style="background-image: url('beds img/img 13.jpg');"></div>
+            </div>
+            <!-- Progress Bar for Reel -->
+            <div class="reel-progress">
+                <div class="reel-progress-bar" id="reelProgressBar"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Testimonials Section (Swiper) -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header gsap-fade-up">
+                <p class="section-subtitle">Testimonials</p>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <div class="title-separator-center"></div>
+            </div>
+
+            <div class="swiper testimonial-swiper gsap-fade-up">
+                <div class="swiper-wrapper">
+                    <!-- Slide 1 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card-premium">
+                            <div class="quote-mark"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"The ambience was vibrant and the staff were extremely polite. The
+                                food was delicious and the environment was welcoming. It's truly a luxurious place for a
+                                grand celebration."</p>
+                            <div class="reviewer-info">
+                                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                                <div>
+                                    <h5 class="reviewer-name">Saakshi Singh</h5>
+                                    <span class="reviewer-date">Guest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card-premium">
+                            <div class="quote-mark"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <p class="review-text">"A superb and serene dining experience with fantastic food and
+                                well-managed staff. The place feels luxurious and relaxing. Absolute value for money and
+                                highly recommended!"</p>
+                            <div class="reviewer-info">
+                                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                                <div>
+                                    <h5 class="reviewer-name">Anil Sukumar</h5>
+                                    <span class="reviewer-date">Guest</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="swiper-slide">
+                        <div class="testimonial-card-premium">
+                            <div class="quote-mark"><i class="fas fa-quote-right"></i></div>
+                            <div class="rating">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i
+                                    class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <p class="review-text">"We hosted a birthday party by the pool deck, and the arrangement was
+                                flawless! Amazing decoration, mouth-watering food, and the hospitality team was very
+                                cooperative."</p>
+                            <div class="reviewer-info">
+                                <div class="avatar"><i class="fas fa-user-circle"></i></div>
+                                <div>
+                                    <h5 class="reviewer-name">Priya Sharma</h5>
+                                    <span class="reviewer-date">Event Host</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="swiper-pagination"></div>
+                <!-- Navigation -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8 & 9. Contact & Location Section -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info gsap-fade-right">
+                    <p class="section-subtitle">Reach Out</p>
+                    <h2 class="section-title text-left">Get In Touch</h2>
+                    <div class="title-separator text-left"></div>
+                    <p class="contact-desc">Ready to plan your next breathtaking event or enjoy a peaceful luxury
+                        dinner? Connect with our team today to reserve your table or book our venue.</p>
+
+                    <div class="glass-card contact-details-card mt-30">
+                        <ul class="contact-list">
+                            <li>
+                                <div class="icon-circle"><i class="fas fa-map-marker-alt"></i></div>
+                                <div>
+                                    <h4>Visit Us</h4>
+                                    <span>Raisen Road, Patel Nagar, Bhopal, Madhya Pradesh 462022</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="icon-circle"><i class="fas fa-phone-alt"></i></div>
+                                <div>
+                                    <h4>Call Us</h4>
+                                    <span>
+                                        <a href="tel:+917898870090" class="hover-gold">+91 7898870090</a> <br>
+                                        <a href="tel:+919826993207" class="hover-gold">+91 9826993207</a>
+                                    </span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="contact-buttons mt-30">
+                        <a href="tel:+917898870090" class="btn btn-primary magnetic-btn"><i
+                                class="fas fa-phone-alt"></i> Call Now</a>
+                        <a href="https://wa.me/917898870090" target="_blank" class="btn btn-whatsapp magnetic-btn"><i
+                                class="fab fa-whatsapp"></i> WhatsApp</a>
+                        <a href="https://www.instagram.com/the_prandium_lux/" target="_blank"
+                            class="btn btn-outline magnetic-btn"><i class="fab fa-instagram"></i> Instagram</a>
+                    </div>
+                </div>
+
+                <div class="contact-map gsap-fade-left">
+                    <div class="map-wrapper glass-card">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d117326.66699388339!2d77.332308960228!3d23.225574044342517!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c41c738096dd5%3A0xe5aef1cefc9f9c06!2sPatel%20Nagar%2C%20Bhopal%2C%20Madhya%20Pradesh!5e0!3m2!1sen!2sin!4v1715082000000!5m2!1sen!2sin"
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <a href="https://maps.app.goo.gl/YourGoogleMapsLinkGoesHere" target="_blank"
+                            class="map-overlay-btn">
+                            <i class="fas fa-external-link-alt"></i> Open in Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="container footer-grid">
+                <div class="footer-brand">
+                    <h2 class="logo-text">The Prandium Lux</h2>
+                    <p class="mt-20">A premium dining and celebration venue offering a perfect blend of luxury, taste,
+                        and hospitality.</p>
+                    <div class="social-links mt-30">
+                        <a href="https://www.instagram.com/the_prandium_lux/" target="_blank" aria-label="Instagram"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/917898870090" target="_blank" aria-label="WhatsApp"><i
+                                class="fab fa-whatsapp"></i></a>
+                        <a href="tel:+917898870090" aria-label="Phone"><i class="fas fa-phone-alt"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Explore</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Our Services</a></li>
+                        <li><a href="#events">Events</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Contact Information</h3>
+                    <ul class="contact-list-text">
+                        <li><i class="fas fa-map-marker-alt"></i> Raisen Road, Patel Nagar, Bhopal, MP 462022</li>
+                        <li><i class="fas fa-phone-alt"></i> +91 7898870090</li>
+                        <li><i class="fas fa-phone-alt"></i> +91 9826993207</li>
+                        <li><i class="fas fa-envelope"></i> contact@prandiumlux.com</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container flex-between">
+                <p>&copy; <span id="year">2026</span> The Prandium Lux. All Rights Reserved.</p>
+                <p class="credit">Website Designed by <span class="text-gold">Raunak Sharma</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP for advanced animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- GLightbox JS for Lightbox Gallery -->
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+    <!-- Swiper JS for Testimonials Carousel -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+
+    <!-- Custom script -->
+    <script src="script.js"></script>
+</body>
+
+</html>
